@@ -1,24 +1,86 @@
 # はちみー Pedal · 电吉他变声效果器
 
-把电吉他变成「哈基米南北绿豆」那种甜冲的萌音人声，也能变成初音未来的电子歌姬。
-独立实时 App：Python DSP 引擎 + 浏览器控制面板。
+弹一个音，吉他变成「哈基米南北绿豆」那种甜冲的萌音人声；也可以变初音未来，或者干脆放屁。
+Python 引擎 + 浏览器控制面板，**macOS / Windows / Linux 都能跑**，只依赖 Python 3.10+ 和两个 pip 包。
 
-> 第一次跑 / 别人下载后怎么装怎么启动 → 看 **[docs/本地运行说明.md](docs/本地运行说明.md)**。
+## 🚀 快速开始（三步跑起来）
 
-```
-吉他 → QC 综合效果器（用你自己的音色，建议 clean）→ Scarlett 2i2 输入 1
-                                                        ↓
-                                          はちみー Pedal（本程序）
-                                                        ↓
-                                              监听音箱（2i2 输出）
+**macOS / Linux**
+
+```bash
+./run.sh
 ```
 
-## 两种音源模式
+**Windows**（cmd / PowerShell 里跑，或直接双击）
+
+```bat
+run.bat
+```
+
+脚本会自动建虚拟环境 `.venv`、装依赖（`numpy` + `sounddevice`）、连声卡，并在浏览器打开
+控制面板 <http://127.0.0.1:8765/>。弹一个音就能听到人声了。
+
+> 不想用脚本（或脚本没反应）就手敲这三条：
+>
+> ```bash
+> python3 -m venv .venv                         # Windows: python -m venv .venv
+> .venv/bin/pip install -r requirements.txt     # Windows: .venv\Scripts\pip install -r requirements.txt
+> .venv/bin/python -m pedals                    # Windows: .venv\Scripts\python -m pedals
+> ```
+
+**环境要求**：Python 3.10+（实测 3.14）。`sounddevice` 自带 PortAudio，macOS 走 CoreAudio、
+Windows 走 WASAPI，不用另装驱动。音源缓存（约 27 MB）已经随仓库提交，所以**不需要 macOS 的 `say`**
+也能直接出声。
+
+### 常用参数
+
+```bash
+./run.sh --list-devices                       # 看设备编号（Windows: run.bat --list-devices）
+./run.sh --in-dev 2 --out-dev 2 --channel 0   # 指定输入/输出设备 & 通道（--channel 0 = 第 1 路）
+./run.sh --no-live                            # 只开面板、不连声卡（调参用）
+./run.sh --port 8780                          # 换端口（8765 被占用时）
+./run.sh --preset fart                        # 启动时直接选某个预设
+```
+
+### 不插琴先听
+
+```bash
+.venv/bin/python -m pedals.render --list        # 看所有预设
+.venv/bin/python -m pedals.render --all --demo  # 每个预设渲一条 wav 到 out/
+```
+（Windows 把 `.venv/bin/python` 换成 `.venv\Scripts\python`）
+
+`out/` 里会出来一堆 wav，双击听就行：`hakimi_real.wav`（真实人声·日，推荐先听这个）、
+`hakimi_real_cn.wav`（中文「哈基米 南北绿豆」）、`miku_real.wav`（初音风）、`fart.wav`（放屁）。
+
+**用自己的录音渲染：**
+
+```bash
+.venv/bin/python -m pedals.render --preset hakimi_real --in take.wav --out out/mine.wav
+.venv/bin/python -m pedals.render --preset hakimi_real --demo --param voice_set=hakimi_cn
+```
+
+更详细的安装 / 排错 / Windows 说明 → **[docs/本地运行说明.md](docs/本地运行说明.md)**
+
+### 接线
+
+```
+吉他 →（可选）综合效果器（用你自己的音色，建议 clean）→ 声卡输入 1
+                                                        ↓
+                                           はちみー Pedal（本程序）
+                                                        ↓
+                                              声卡输出 → 监听音箱
+```
+
+---
+
+## 三种音源模式
 
 | 模式 | 做什么 | 延迟 | 听感 |
 |---|---|---|---|
 | **sampler（默认）** | 弹一个音 → 触发一个**真人录音的音节**，按吉他音高变调播放 | **0 ms** | 真人声音，不假 |
 | vocoder | 整条信号过 STFT 相位声码器改音高/共振峰/频响 | 16 ms | 机器人/电音味 |
+| **fart** | 弹一个音 → 随机放一个**真实屁声**（32 个采样），干湿度/音高跟随可调 | 0 ms | 就是放屁 |
 
 **为什么加了 sampler**：纯 DSP 变声器再怎么调，本质是"算出来的人声"——缺真人录音里的
 辅音、气声、共振峰细节，所以听着假。sampler 直接拿**真人录音的音节**当素材，
@@ -27,38 +89,6 @@
 素材来自 macOS 自带的 `say`：**Kyoko（日文女声）/ Tingting（中文女声）** ——
 这些语音本身就是**真人录音的音素拼接**，完全合法、免下载、免授权。
 而且**可以直接换成你自己录的**（见下面「换成你自己的声音」）。
-
----
-
-## 快速开始
-
-```bash
-./run.sh                    # 自动建 venv、装依赖、连 Scarlett、开面板
-./run.sh --list-devices     # 看设备编号
-./run.sh --in-dev 2 --out-dev 2 --channel 0 --port 8765
-./run.sh --no-live          # 只开面板不连声卡（调参用）
-```
-
-浏览器打开 <http://127.0.0.1:8765/>，默认预设是 **ハチミー · 真实人声（日）**。
-
-**不插琴先听：**
-
-```bash
-.venv/bin/python -m pedals.render --all --demo   # 每个预设渲一条 wav 到 out/
-open out/hakimi_real.wav                         # 真实人声版（推荐先听这个）
-open out/hakimi_real_cn.wav                      # 中文女声「哈基米 南北绿豆」
-open out/miku_real.wav                           # 初音真实人声版
-open out/demo_dry.wav                            # 干声基准，对比用
-```
-
-`out/` 里的旧预设（`hakimi.wav` / `miku.wav` …）是 vocoder 模式，可以 A/B 对比一下就知道差别。
-
-**用自己的录音渲染：**
-
-```bash
-.venv/bin/python -m pedals.render --preset hakimi_real --in take.wav --out out/mine.wav
-.venv/bin/python -m pedals.render --preset hakimi_real --demo --param voice_set=hakimi_cn
-```
 
 ---
 
@@ -84,6 +114,7 @@ sampler 模式默认**自动翻词**（`sampler_advance` 开）：每弹一个�
 |---|---|---|
 | 主控 | 直通 / **音源模式** / 输出音量 | `sampler` = 真实人声，`vocoder` = 纯 DSP |
 | **真实人声音源** | **人声音源**、人声音量、吉他原声余量、自动翻词、**双音识别** | 选 日文/中文 女声；余量推大就是"人声 + 吉他"合唱；双音识别（默认开） |
+| **放屁** | **干湿度**、屁声音量、**音高跟随** | 0=干（短促清脆）→ 1=拉稀（咕噜咕噜）；音高跟随 0=不变调，默认 0.25 只跟一点点 |
 | 音高 | 音高（半音）、共振峰 | sampler 模式下音高由你的吉他决定，"音高"是额外整体移调 |
 | 音准 | **电音量化**、量化音阶、颤音 | 量化越满，唱出的音越"锁"在音阶上 |
 | 输入 | 输入增益、噪声门、**音符触发阈值** | 弹得轻也要触发就调低阈值 |
@@ -104,6 +135,7 @@ sampler 模式默认**自动翻词**（`sampler_advance` 开）：每弹一个�
 | 哈基米 · 真实人声（中） | 中文女声念 哈基米 南北绿豆 曼波 |
 | **初音 · 真实人声（日）** | 真人女声 + 合唱 + 数码感 |
 | 哈基米 · DSP 变声器 | 纯 DSP 版（就是"假"那版，留着对比） |
+| **💨 放屁（随机） / 干屁 / 拉稀** | 32 个真实屁声随机出，干湿度旋钮从干调到拉稀，还能轻微跟音高 |
 | 哈基米 · 鬼畜加速 / 初音 DSP / Sweet / 猫叫 / 普通人声化 / 原声直通 | DSP 变体 |
 
 ---

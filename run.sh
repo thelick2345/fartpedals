@@ -5,7 +5,9 @@ cd "$(dirname "$0")"
 
 if [ ! -d .venv ]; then
   echo "→ 建虚拟环境 .venv"
-  python3 -m venv .venv
+  PY=python3
+  command -v python3 >/dev/null 2>&1 || PY=python
+  "$PY" -m venv .venv
 fi
 .venv/bin/pip install -q -r requirements.txt
 

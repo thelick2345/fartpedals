@@ -1,0 +1,293 @@
+{
+  "name": "miku_jp",
+  "spec": {
+    "label": "初音 · 日文女声 Kyoko",
+    "voice": "Kyoko",
+    "note": "日文假名唱名：みく みく ねる",
+    "sequence": [
+      "mi",
+      "ku",
+      "mi",
+      "ku",
+      "ne",
+      "ru",
+      "a",
+      "i",
+      "u",
+      "e",
+      "o"
+    ]
+  },
+  "syllables": [
+    {
+      "name": "mi",
+      "text": "ミー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 3638,
+          "loop_end": 11493,
+          "length": 77516
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 1819,
+          "loop_end": 5746,
+          "length": 38758
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 910,
+          "loop_end": 2874,
+          "length": 19379
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 455,
+          "loop_end": 1437,
+          "length": 9690
+        }
+      ]
+    },
+    {
+      "name": "ku",
+      "text": "クー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 5648,
+          "loop_end": 13503,
+          "length": 83580
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2824,
+          "loop_end": 6751,
+          "length": 41790
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1412,
+          "loop_end": 3376,
+          "length": 20895
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 706,
+          "loop_end": 1688,
+          "length": 10448
+        }
+      ]
+    },
+    {
+      "name": "ne",
+      "text": "ネー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 8192,
+          "loop_end": 16047,
+          "length": 77608
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 4096,
+          "loop_end": 8023,
+          "length": 38804
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 2048,
+          "loop_end": 4012,
+          "length": 19402
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1024,
+          "loop_end": 2006,
+          "length": 9701
+        }
+      ]
+    },
+    {
+      "name": "ru",
+      "text": "ルー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 5644,
+          "loop_end": 13499,
+          "length": 82422
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2822,
+          "loop_end": 6749,
+          "length": 41211
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1411,
+          "loop_end": 3375,
+          "length": 20606
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 706,
+          "loop_end": 1688,
+          "length": 10303
+        }
+      ]
+    },
+    {
+      "name": "a",
+      "text": "アー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 20480,
+          "loop_end": 28335,
+          "length": 78382
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 10240,
+          "loop_end": 14167,
+          "length": 39191
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 5120,
+          "loop_end": 7084,
+          "length": 19596
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 2560,
+          "loop_end": 3542,
+          "length": 9798
+        }
+      ]
+    },
+    {
+      "name": "i",
+      "text": "イー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 2048,
+          "loop_end": 9903,
+          "length": 83294
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 1024,
+          "loop_end": 4951,
+          "length": 41647
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 512,
+          "loop_end": 2476,
+          "length": 20824
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 256,
+          "loop_end": 1238,
+          "length": 10412
+        }
+      ]
+    },
+    {
+      "name": "u",
+      "text": "ウー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 15328,
+          "loop_end": 23183,
+          "length": 79910
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 7664,
+          "loop_end": 11591,
+          "length": 39955
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 3832,
+          "loop_end": 5796,
+          "length": 19978
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1916,
+          "loop_end": 2898,
+          "length": 9989
+        }
+      ]
+    },
+    {
+      "name": "e",
+      "text": "エー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 4106,
+          "loop_end": 11961,
+          "length": 77138
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2053,
+          "loop_end": 5980,
+          "length": 38569
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1026,
+          "loop_end": 2990,
+          "length": 19284
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 513,
+          "loop_end": 1495,
+          "length": 9642
+        }
+      ]
+    },
+    {
+      "name": "o",
+      "text": "オー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 15872,
+          "loop_end": 23727,
+          "length": 80112
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 7936,
+          "loop_end": 11863,
+          "length": 40056
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 3968,
+          "loop_end": 5932,
+          "length": 20028
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1984,
+          "loop_end": 2966,
+          "length": 10014
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "sr": 48000,
+  "count": 32,
+  "samples": [
+    {
+      "key": "s000",
+      "wetness": 0.0,
+      "dur": 0.175,
+      "centroid": 3388,
+      "bubble": 0.39,
+      "title": "FART 50",
+      "source": "663636"
+    },
+    {
+      "key": "s001",
+      "wetness": 0.055,
+      "dur": 0.213,
+      "centroid": 2730,
+      "bubble": 0.44,
+      "title": "FART 50",
+      "source": "663636"
+    },
+    {
+      "key": "s002",
+      "wetness": 0.075,
+      "dur": 0.403,
+      "centroid": 3012,
+      "bubble": 0.24,
+      "title": "WAV Fart Vegan 086",
+      "source": "777448"
+    },
+    {
+      "key": "s003",
+      "wetness": 0.076,
+      "dur": 0.163,
+      "centroid": 2436,
+      "bubble": 0.5,
+      "title": "FART 50",
+      "source": "663636"
+    },
+    {
+      "key": "s004",
+      "wetness": 0.095,
+      "dur": 0.171,
+      "centroid": 1065,
+      "bubble": 0.52,
+      "title": "fart5b",
+      "source": "260961"
+    },
+    {
+      "key": "s005",
+      "wetness": 0.163,
+      "dur": 0.694,
+      "centroid": 3364,
+      "bubble": 0.31,
+      "title": "FART 50",
+      "source": "663636"
+    },
+    {
+      "key": "s006",
+      "wetness": 0.165,
+      "dur": 0.269,
+      "centroid": 1880,
+      "bubble": 0.55,
+      "title": "fart 3",
+      "source": "61055"
+    },
+    {
+      "key": "s007",
+      "wetness": 0.187,
+      "dur": 0.372,
+      "centroid": 4319,
+      "bubble": 0.4,
+      "title": "WAV Fart Vegan 086",
+      "source": "777448"
+    },
+    {
+      "key": "s008",
+      "wetness": 0.225,
+      "dur": 0.83,
+      "centroid": 2972,
+      "bubble": 0.32,
+      "title": "fart short",
+      "source": "691977"
+    },
+    {
+      "key": "s009",
+      "wetness": 0.251,
+      "dur": 0.235,
+      "centroid": 3801,
+      "bubble": 0.56,
+      "title": "WAV Fart Vegan 086",
+      "source": "777448"
+    },
+    {
+      "key": "s010",
+      "wetness": 0.257,
+      "dur": 0.564,
+      "centroid": 4541,
+      "bubble": 0.38,
+      "title": "Fart 6",
+      "source": "163386"
+    },
+    {
+      "key": "s011",
+      "wetness": 0.325,
+      "dur": 0.42,
+      "centroid": 7523,
+      "bubble": 0.36,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s012",
+      "wetness": 0.345,
+      "dur": 0.272,
+      "centroid": 2948,
+      "bubble": 0.47,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s013",
+      "wetness": 0.379,
+      "dur": 0.501,
+      "centroid": 5178,
+      "bubble": 0.38,
+      "title": "Nasty fart",
+      "source": "645339"
+    },
+    {
+      "key": "s014",
+      "wetness": 0.382,
+      "dur": 0.293,
+      "centroid": 1025,
+      "bubble": 0.5,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s015",
+      "wetness": 0.416,
+      "dur": 0.28,
+      "centroid": 6782,
+      "bubble": 0.55,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s016",
+      "wetness": 0.429,
+      "dur": 0.197,
+      "centroid": 5839,
+      "bubble": 0.62,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s017",
+      "wetness": 0.43,
+      "dur": 0.322,
+      "centroid": 7218,
+      "bubble": 0.55,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s018",
+      "wetness": 0.444,
+      "dur": 0.653,
+      "centroid": 5734,
+      "bubble": 0.57,
+      "title": "WAV Fart Vegan 086",
+      "source": "777448"
+    },
+    {
+      "key": "s019",
+      "wetness": 0.469,
+      "dur": 0.189,
+      "centroid": 5766,
+      "bubble": 0.67,
+      "title": "Wet Fart",
+      "source": "186574"
+    },
+    {
+      "key": "s020",
+      "wetness": 0.496,
+      "dur": 0.264,
+      "centroid": 5424,
+      "bubble": 0.66,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s021",
+      "wetness": 0.499,
+      "dur": 0.168,
+      "centroid": 7073,
+      "bubble": 0.72,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s022",
+      "wetness": 0.537,
+      "dur": 0.346,
+      "centroid": 7061,
+      "bubble": 0.67,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s023",
+      "wetness": 0.605,
+      "dur": 0.434,
+      "centroid": 7959,
+      "bubble": 0.71,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s024",
+      "wetness": 0.624,
+      "dur": 0.731,
+      "centroid": 8398,
+      "bubble": 0.57,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s025",
+      "wetness": 0.65,
+      "dur": 0.793,
+      "centroid": 7481,
+      "bubble": 0.57,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s026",
+      "wetness": 0.682,
+      "dur": 0.442,
+      "centroid": 7453,
+      "bubble": 0.82,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s027",
+      "wetness": 0.702,
+      "dur": 0.499,
+      "centroid": 7063,
+      "bubble": 0.79,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s028",
+      "wetness": 0.77,
+      "dur": 1.346,
+      "centroid": 4999,
+      "bubble": 0.72,
+      "title": "fart5",
+      "source": "27138"
+    },
+    {
+      "key": "s029",
+      "wetness": 0.954,
+      "dur": 1.067,
+      "centroid": 5675,
+      "bubble": 1.06,
+      "title": "Diarrhea Sound",
+      "source": "585722"
+    },
+    {
+      "key": "s030",
+      "wetness": 0.964,
+      "dur": 1.612,
+      "centroid": 3996,
+      "bubble": 0.76,
+      "title": "Fart#005",
+      "source": "840755"
+    },
+    {
+      "key": "s031",
+      "wetness": 1.0,
+      "dur": 1.39,
+      "centroid": 3091,
+      "bubble": 0.68,
+      "title": "Bad Chili Fart",
+      "source": "94989"
+    }
+  ]
+}

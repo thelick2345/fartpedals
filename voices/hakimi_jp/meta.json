@@ -1,0 +1,324 @@
+{
+  "name": "hakimi_jp",
+  "spec": {
+    "label": "哈基米 · 日文女声 Kyoko",
+    "voice": "Kyoko",
+    "note": "《はちみーのうた》原词：はちみーをなめると（喝了蜂蜜特饮的话）",
+    "sequence": [
+      "ha",
+      "chi",
+      "mi",
+      "mi",
+      "wo",
+      "na",
+      "me",
+      "ru",
+      "to",
+      "man",
+      "bo"
+    ],
+    "note2": "曼波 = マンボ（mambo）"
+  },
+  "syllables": [
+    {
+      "name": "ha",
+      "text": "ハー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 10284,
+          "loop_end": 18139,
+          "length": 81324
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 5142,
+          "loop_end": 9069,
+          "length": 40662
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 2571,
+          "loop_end": 4535,
+          "length": 20331
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1286,
+          "loop_end": 2268,
+          "length": 10166
+        }
+      ]
+    },
+    {
+      "name": "chi",
+      "text": "チー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 8814,
+          "loop_end": 16669,
+          "length": 79304
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 4407,
+          "loop_end": 8334,
+          "length": 39652
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 2204,
+          "loop_end": 4168,
+          "length": 19826
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1102,
+          "loop_end": 2084,
+          "length": 9913
+        }
+      ]
+    },
+    {
+      "name": "mi",
+      "text": "ミー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 3638,
+          "loop_end": 11493,
+          "length": 77516
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 1819,
+          "loop_end": 5746,
+          "length": 38758
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 910,
+          "loop_end": 2874,
+          "length": 19379
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 455,
+          "loop_end": 1437,
+          "length": 9690
+        }
+      ]
+    },
+    {
+      "name": "wo",
+      "text": "ヲー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 10640,
+          "loop_end": 18495,
+          "length": 84414
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 5320,
+          "loop_end": 9247,
+          "length": 42207
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 2660,
+          "loop_end": 4624,
+          "length": 21104
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1330,
+          "loop_end": 2312,
+          "length": 10552
+        }
+      ]
+    },
+    {
+      "name": "na",
+      "text": "ナー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 9728,
+          "loop_end": 17583,
+          "length": 77284
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 4864,
+          "loop_end": 8791,
+          "length": 38642
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 2432,
+          "loop_end": 4396,
+          "length": 19321
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1216,
+          "loop_end": 2198,
+          "length": 9660
+        }
+      ]
+    },
+    {
+      "name": "me",
+      "text": "メー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 6656,
+          "loop_end": 14511,
+          "length": 78694
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 3328,
+          "loop_end": 7255,
+          "length": 39347
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1664,
+          "loop_end": 3628,
+          "length": 19674
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 832,
+          "loop_end": 1814,
+          "length": 9837
+        }
+      ]
+    },
+    {
+      "name": "ru",
+      "text": "ルー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 5644,
+          "loop_end": 13499,
+          "length": 82422
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2822,
+          "loop_end": 6749,
+          "length": 41211
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1411,
+          "loop_end": 3375,
+          "length": 20606
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 706,
+          "loop_end": 1688,
+          "length": 10303
+        }
+      ]
+    },
+    {
+      "name": "to",
+      "text": "トー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 3556,
+          "loop_end": 11411,
+          "length": 79974
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 1778,
+          "loop_end": 5705,
+          "length": 39987
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 889,
+          "loop_end": 2853,
+          "length": 19994
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 445,
+          "loop_end": 1427,
+          "length": 9997
+        }
+      ]
+    },
+    {
+      "name": "man",
+      "text": "マン",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 4632,
+          "loop_end": 12487,
+          "length": 83342
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2316,
+          "loop_end": 6243,
+          "length": 41671
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1158,
+          "loop_end": 3122,
+          "length": 20836
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 579,
+          "loop_end": 1561,
+          "length": 10418
+        }
+      ]
+    },
+    {
+      "name": "bo",
+      "text": "ボー",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 7714,
+          "loop_end": 15569,
+          "length": 77304
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 3857,
+          "loop_end": 7784,
+          "length": 38652
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1928,
+          "loop_end": 3892,
+          "length": 19326
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 964,
+          "loop_end": 1946,
+          "length": 9663
+        }
+      ]
+    }
+  ]
+}

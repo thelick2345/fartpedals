@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>はちみー Pedal · 电吉他变声效果器</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="drop"></div>
+    <div>
+      <h1>はちみー Pedal</h1>
+      <p class="tagline">电吉他变声效果器 · 哈基米 / 初音未来</p>
+    </div>
+  </div>
+  <div class="badges">
+    <span class="badge" id="badge-status">连接中…</span>
+    <span class="badge" id="badge-sr">—</span>
+    <span class="badge" id="badge-latency">—</span>
+    <span class="badge" id="badge-cpu">—</span>
+  </div>
+</header>
+
+<section class="presets" id="presets"></section>
+
+<main class="layout">
+  <div class="controls" id="controls"></div>
+
+  <aside class="side">
+    <div class="card">
+      <h2>实时</h2>
+      <div class="note">
+        <span id="note-name">—</span>
+        <span id="note-hz" class="dim">—</span>
+      </div>
+      <div class="conf"><div class="conf-fill" id="conf-fill"></div></div>
+      <dl class="stats">
+        <dt>移调比</dt><dd id="stat-ratio">—</dd>
+        <dt>输入峰值</dt><dd id="stat-in">—</dd>
+        <dt>输出峰值</dt><dd id="stat-out">—</dd>
+        <dt>丢帧</dt><dd id="stat-xruns">0</dd>
+      </dl>
+      <div class="note-fine" id="status-line"></div>
+    </div>
+
+    <div class="card">
+      <h2>设备</h2>
+      <label class="field">输入<select id="dev-in"></select></label>
+      <label class="field">输出<select id="dev-out"></select></label>
+      <label class="field">输入通道<select id="ch-in"></select></label>
+      <button id="btn-restart" class="btn">重新连接声卡</button>
+    </div>
+
+    <div class="card">
+      <h2>录音</h2>
+      <button id="btn-rec" class="btn">● 开始录音</button>
+      <p class="note-fine" id="rec-status">录的是处理后的输出，存成 wav → 可直接拖进 Logic</p>
+    </div>
+
+    <div class="card">
+      <h2>保存预设</h2>
+      <input id="preset-name" placeholder="我的音色">
+      <button id="btn-save" class="btn">保存当前参数</button>
+    </div>
+
+    <div class="card hint">
+      <h2>接线</h2>
+      <p>吉他 → QC（用你自己的音色）→ 2i2 输入 1<br>监听音箱走 2i2 输出。<br>
+      <b>建议 QC 用 clean / 箱头箱体</b>：变声器吃干净信号才清晰，重失真只会糊成噪音。<br>
+      感觉延迟比上面显示的大很多的话，先看监听音箱是不是<b>蓝牙</b>的（蓝牙自带 100–300ms），以及 QC 是不是开着 delay / reverb。</p>
+    </div>
+  </aside>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

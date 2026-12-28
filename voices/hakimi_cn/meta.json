@@ -1,0 +1,291 @@
+{
+  "name": "hakimi_cn",
+  "spec": {
+    "label": "哈基米 · 中文女声 Tingting",
+    "voice": "Tingting",
+    "note": "中文空耳版：哈基米 南北绿豆",
+    "sequence": [
+      "ha",
+      "ji",
+      "mi",
+      "nan",
+      "bei",
+      "lv",
+      "dou",
+      "man",
+      "bo"
+    ]
+  },
+  "syllables": [
+    {
+      "name": "ha",
+      "text": "哈",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 18006,
+          "loop_end": 25861,
+          "length": 78748
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 9003,
+          "loop_end": 12930,
+          "length": 39374
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 4502,
+          "loop_end": 6466,
+          "length": 19687
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 2251,
+          "loop_end": 3233,
+          "length": 9844
+        }
+      ]
+    },
+    {
+      "name": "ji",
+      "text": "基",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 16462,
+          "loop_end": 24317,
+          "length": 78534
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 8231,
+          "loop_end": 12158,
+          "length": 39267
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 4116,
+          "loop_end": 6080,
+          "length": 19634
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 2058,
+          "loop_end": 3040,
+          "length": 9817
+        }
+      ]
+    },
+    {
+      "name": "mi",
+      "text": "米",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 8174,
+          "loop_end": 16029,
+          "length": 82668
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 4087,
+          "loop_end": 8014,
+          "length": 41334
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 2044,
+          "loop_end": 4008,
+          "length": 20667
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 1022,
+          "loop_end": 2004,
+          "length": 10334
+        }
+      ]
+    },
+    {
+      "name": "nan",
+      "text": "南",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 7616,
+          "loop_end": 15471,
+          "length": 78316
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 3808,
+          "loop_end": 7735,
+          "length": 39158
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1904,
+          "loop_end": 3868,
+          "length": 19579
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 952,
+          "loop_end": 1934,
+          "length": 9790
+        }
+      ]
+    },
+    {
+      "name": "bei",
+      "text": "北",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 5097,
+          "loop_end": 14261,
+          "length": 79280
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2516,
+          "loop_end": 7098,
+          "length": 39137
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1258,
+          "loop_end": 3549,
+          "length": 19568
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 629,
+          "loop_end": 1774,
+          "length": 9784
+        }
+      ]
+    },
+    {
+      "name": "lv",
+      "text": "绿",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 2048,
+          "loop_end": 9903,
+          "length": 77788
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 1024,
+          "loop_end": 4951,
+          "length": 38894
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 512,
+          "loop_end": 2476,
+          "length": 19447
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 256,
+          "loop_end": 1238,
+          "length": 9724
+        }
+      ]
+    },
+    {
+      "name": "dou",
+      "text": "豆",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 5369,
+          "loop_end": 12787,
+          "length": 77568
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 2756,
+          "loop_end": 6465,
+          "length": 39812
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 1359,
+          "loop_end": 3214,
+          "length": 19634
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 679,
+          "loop_end": 1606,
+          "length": 9817
+        }
+      ]
+    },
+    {
+      "name": "man",
+      "text": "曼",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 1538,
+          "loop_end": 9393,
+          "length": 79146
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 769,
+          "loop_end": 4696,
+          "length": 39573
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 384,
+          "loop_end": 2348,
+          "length": 19786
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 192,
+          "loop_end": 1174,
+          "length": 9893
+        }
+      ]
+    },
+    {
+      "name": "bo",
+      "text": "波",
+      "zones": [
+        {
+          "f0": 110.0,
+          "loop_start": 2040,
+          "loop_end": 9895,
+          "length": 84540
+        },
+        {
+          "f0": 220.0,
+          "loop_start": 1020,
+          "loop_end": 4947,
+          "length": 42270
+        },
+        {
+          "f0": 440.0,
+          "loop_start": 510,
+          "loop_end": 2474,
+          "length": 21135
+        },
+        {
+          "f0": 880.0,
+          "loop_start": 255,
+          "loop_end": 1237,
+          "length": 10568
+        }
+      ]
+    }
+  ]
+}
